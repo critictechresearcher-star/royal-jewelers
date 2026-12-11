@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Jewellers | BIS 916 Gold, Certified Diamonds &amp; Heritage Bridal Jewellery</title>
+  <meta name="description" content="Royal Jewellers — Timeless Craftsmanship. Certified Purity. Explore 22K BIS 916 gold, IGI certified diamonds, platinum, silver articles, and Royal Golden 11 purchase plan." />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ================= UTILITY LIVE RATE BAR ================= -->
+  <div class="utility-bar" role="region" aria-label="Live Bullion Rates">
+    <div class="container utility-bar__inner">
+      <button type="button" class="rate-strip" id="openRateHistoryBtn" aria-label="View 7-day Gold and Silver Rate History">
+        <span class="rate-strip__badge">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span id="rateDateLabel">11 Dec 2026</span>
+        </span>
+        <div class="rate-strip__items" id="liveRateTicker"></div>
+        <span class="rate-strip__cta">7-Day Trend <i data-lucide="chevron-right"></i></span>
+      </button>
+
+      <div class="utility-bar__links">
+        <button type="button" class="utility-link" data-open-modal="videoModal">
+          <i data-lucide="video"></i> Royal Live (Video Call)
+        </button>
+        <a href="#showrooms" class="utility-link">
+          <i data-lucide="map-pin"></i> Locate Showroom
+        </a>
+        <a href="#purchase-plan" class="utility-link">
+          <i data-lucide="calendar-check"></i> Purchase Plan
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MAIN STICKY NAVBAR ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container navbar">
+      <!-- Mobile Menu Trigger -->
+      <button type="button" class="icon-btn mobile-menu-trigger" id="mobileMenuBtn" aria-label="Open navigation menu" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <!-- Brand Logo -->
+      <a href="#top" class="brand" aria-label="Royal Jewellers Home">
+        <svg class="brand__emblem" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="41" height="41" rx="2" stroke="#C9A24B" stroke-width="1.2"/>
+          <path d="M11 28L14.5 16L22 22.5L29.5 16L33 28H11Z" stroke="#C9A24B" stroke-width="1.35" stroke-linejoin="round"/>
+          <path d="M22 10.5L24 14L22 17.5L20 14L22 10.5Z" fill="#C9A24B"/>
+          <line x1="12" y1="31.5" x2="32" y2="31.5" stroke="#C9A24B" stroke-width="1.2"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__wordmark">ROYAL JEWELLERS</span>
+          <span class="brand__subtext">EST. 1968 &bull; BIS 916 HALLMARKED</span>
+        </span>
+      </a>
+
+      <!-- Primary Desktop Navigation -->
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item has-mega-menu">
+            <button type="button" class="nav-link" aria-expanded="false" aria-controls="allJewelleryMegaMenu">
+              All Jewellery <i data-lucide="chevron-down"></i>
+            </button>
+            <div class="mega-menu" id="allJewelleryMegaMenu">
+              <div class="container mega-menu__grid">
+                <div class="mega-menu__col">
+                  <h4>Shop by Category</h4>
+                  <ul>
+                    <li><a href="#catalog" data-filter-type="necklace">Necklaces</a></li>
+                    <li><a href="#catalog" data-filter-type="necklace">Chokers &amp; Harams</a></li>
+                    <li><a href="#catalog" data-filter-type="earrings">Earrings &amp; Jhumkas</a></li>
+                    <li><a href="#catalog" data-filter-type="bangles">Bangles &amp; Bracelets</a></li>
+                    <li><a href="#catalog" data-filter-type="rings">Rings</a></li>
+                    <li><a href="#catalog" data-filter-type="mangalsutra">Mangalsutras</a></li>
+                    <li><a href="#catalog" data-filter-type="chains">Chains</a></li>
+                    <li><a href="#catalog" data-filter-type="earrings">Nosepins</a></li>
+                    <li><a href="#catalog" data-filter-type="bangles">Anklets &amp; Oddiyanam</a></li>
+                  </ul>
+                </div>
+                <div class="mega-menu__col">
+                  <h4>Shop by Metal</h4>
+                  <ul>
+                    <li><a href="#catalog" data-filter-cat="gold">22K Gold Jewellery</a></li>
+                    <li><a href="#catalog" data-filter-cat="diamond">Diamond Jewellery</a></li>
+                    <li><a href="#catalog" data-filter-cat="diamond">Solitaires</a></li>
+                    <li><a href="#catalog" data-filter-cat="platinum">Platinum Jewellery</a></li>
+                    <li><a href="#catalog" data-filter-cat="diamond">Rose Gold</a></li>
+                    <li><a href="#catalog" data-filter-cat="silver">Silver Articles &amp; Jewellery</a></li>
+                  </ul>
+                </div>
+                <div class="mega-menu__col">
+                  <h4>Shop by Occasion</h4>
+                  <ul>
+                    <li><a href="#bridal">Bridal &amp; Wedding</a></li>
+                    <li><a href="#collections">Festive &amp; Temple</a></li>
+                    <li><a href="#catalog" data-filter-cat="under50k">Everyday &amp; Office Wear</a></li>
+                    <li><a href="#catalog" data-filter-cat="diamond">Party &amp; Statement</a></li>
+                    <li><a href="#gifting">Anniversary Gifting</a></li>
+                  </ul>
+                </div>
+                <div class="mega-menu__col">
+                  <h4>Shop by Recipient</h4>
+                  <ul>
+                    <li><a href="#catalog" data-filter-cat="gold">Women's Jewellery</a></li>
+                    <li><a href="#catalog" data-filter-cat="platinum">Men's Jewellery</a></li>
+                    <li><a href="#catalog" data-filter-cat="under50k">Kids' Jewellery</a></li>
+                    <li><a href="#catalog" data-filter-type="coins">Gold Coins &amp; Bars</a></li>
+                  </ul>
+                </div>
+                <div class="mega-menu__feature">
+                  <div class="mega-feature-card">
+                    <span class="eyebrow-light">NEW LOOKBOOK</span>
+                    <h3>Kalyana Bridal 2026</h3>
+                    <p>Handcrafted 22K Nakshi harams &amp; heritage bridal sets.</p>
+                    <a href="#bridal" class="btn btn--gold-outline">Explore Lookbook</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item"><a href="#catalog" class="nav-link" data-filter-cat="gold">Gold</a></li>
+          <li class="nav-item"><a href="#catalog" class="nav-link" data-filter-cat="diamond">Diamond</a></li>
+          <li class="nav-item"><a href="#catalog" class="nav-link" data-filter-cat="platinum">Platinum</a></li>
+          <li class="nav-item"><a href="#catalog" class="nav-link" data-filter-cat="silver">Silver</a></li>
+          <li class="nav-item"><a href="#bridal" class="nav-link nav-link--highlight">Royal Brides</a></li>
+          <li class="nav-item"><a href="#collections" class="nav-link">Collections</a></li>
+          <li class="nav-item"><a href="#gifting" class="nav-link">Gifting</a></li>
+        </ul>
+      </nav>
+
+      <!-- Utility Actions -->
+      <div class="navbar__actions">
+        <div class="search-box" id="desktopSearchBox">
+          <i data-lucide="search" class="search-box__icon"></i>
+          <input type="search" id="globalSearchInput" placeholder="Search necklaces, 916 bangles..." autocomplete="off" aria-label="Search jewellery catalog" />
+          <div class="search-results-dropdown" id="searchDropdown" hidden></div>
+        </div>
+
+        <button type="button" class="icon-btn" id="openWishlistBtn" aria-label="Wishlist">
+          <i data-lucide="heart"></i>
+          <span class="badge-count" id="wishlistBadge">0</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="openCartBtn" aria-label="Shopping Bag">
+          <i data-lucide="shopping-bag"></i>
+          <span class="badge-count" id="cartBadge">0</span>
+        </button>
+
+        <button type="button" class="account-btn" data-open-modal="accountModal">
+          <i data-lucide="user"></i>
+          <span>Sign In</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside class="drawer drawer--left" id="mobileNavDrawer" aria-hidden="true">
+    <div class="drawer__header">
+      <span class="drawer__title">Royal Jewellers</span>
+      <button type="button" class="icon-btn" data-close-drawer="mobileNavDrawer" aria-label="Close menu">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+    <div class="drawer__body">
+      <div class="mobile-search-wrap">
+        <input type="search" id="mobileSearchInput" placeholder="Search gold, diamond, SKU..." />
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#catalog" data-filter-cat="all" data-close-drawer="mobileNavDrawer">All Jewellery</a></li>
+        <li><a href="#catalog" data-filter-cat="gold" data-close-drawer="mobileNavDrawer">22K Gold Jewellery</a></li>
+        <li><a href="#catalog" data-filter-cat="diamond" data-close-drawer="mobileNavDrawer">Certified Diamonds</a></li>
+        <li><a href="#catalog" data-filter-cat="platinum" data-close-drawer="mobileNavDrawer">Platinum (Pt 950)</a></li>
+        <li><a href="#catalog" data-filter-cat="silver" data-close-drawer="mobileNavDrawer">Silver &amp; Articles</a></li>
+        <li><a href="#bridal" data-close-drawer="mobileNavDrawer">Royal Brides Studio</a></li>
+        <li><a href="#customization" data-close-drawer="mobileNavDrawer">Bespoke Customization</a></li>
+        <li><a href="#purchase-plan" data-close-drawer="mobileNavDrawer">Golden 11 Purchase Plan</a></li>
+        <li><a href="#gifting" data-close-drawer="mobileNavDrawer">Gifting &amp; Corporate</a></li>
+        <li><a href="#showrooms" data-close-drawer="mobileNavDrawer">Showroom Locator</a></li>
+      </ul>
+      <div class="mobile-nav-footer">
+        <button type="button" class="btn btn--primary btn--full" data-open-modal="videoModal" data-close-drawer="mobileNavDrawer">
+          Book Royal Live Video Call
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <main id="top">
+    <!-- ================= 1. HERO EDITORIAL CAROUSEL ================= -->
+    <section class="hero" aria-label="Featured Collections">
+      <div class="hero__track" id="heroTrack">
+        <!-- Slide 1 -->
+        <article class="hero-slide is-active" data-slide="0">
+          <div class="hero-slide__bg hero-slide__bg--bridal"></div>
+          <div class="container hero-slide__grid">
+            <div class="hero-slide__content">
+              <span class="eyebrow">ROYAL BRIDES &bull; HERITAGE EDITION</span>
+              <h1>Heirlooms Woven in Pure 22K Gold</h1>
+              <p>Handcrafted South Indian temple harams, antique nakshi chokers, and bridal oddiyanams sculpted by master karigars.</p>
+              <div class="hero-slide__actions">
+                <a href="#bridal" class="btn btn--gold">Explore Bridal Collection</a>
+                <button type="button" class="btn btn--ghost-light" data-open-modal="videoModal">Book Bridal Consultation</button>
+              </div>
+              <div class="hero-slide__meta">
+                <span>BIS 916 HUID Hallmarked</span>
+                <span>&bull;</span>
+                <span>100% Exchange Value</span>
+              </div>
+            </div>
+            <div class="hero-slide__visual" aria-hidden="true">
+              <div class="hero-art-frame">
+                <div class="hero-art-frame__caption">
+                  <span class="mono">SKU RJ-GLD-NK-1042</span>
+                  <span>Lakshmi Nakshi Bridal Haram &bull; 48.5g</span>
+                </div>
+                <svg class="hero-ornament-svg" viewBox="0 0 360 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="goldSilk" x1="0" y1="0" x2="360" y2="400" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#EBD399"/>
+                      <stop offset="0.5" stop-color="#C9A24B"/>
+                      <stop offset="1" stop-color="#8A6424"/>
+                    </linearGradient>
+                  </defs>
+                  <rect x="20" y="20" width="320" height="360" rx="160" stroke="url(#goldSilk)" stroke-width="1" stroke-dasharray="3 5" opacity="0.55"/>
+                  <path d="M92 70 C92 220, 268 220, 268 70" stroke="url(#goldSilk)" stroke-width="5" stroke-linecap="round"/>
+                  <path d="M112 78 C112 195, 248 195, 248 78" stroke="url(#goldSilk)" stroke-width="2" opacity="0.8"/>
+                  <circle cx="180" cy="212" r="34" stroke="url(#goldSilk)" stroke-width="2.5" fill="rgba(74,14,28,0.55)"/>
+                  <circle cx="180" cy="212" r="22" stroke="url(#goldSilk)" stroke-width="1.2"/>
+                  <path d="M180 196 L188 212 L180 228 L172 212 Z" fill="url(#goldSilk)"/>
+                  <circle cx="136" cy="192" r="10" stroke="url(#goldSilk)" stroke-width="1.5"/>
+                  <circle cx="224" cy="192" r="10" stroke="url(#goldSilk)" stroke-width="1.5"/>
+                  <circle cx="110" cy="158" r="8" stroke="url(#goldSilk)" stroke-width="1.3"/>
+                  <circle cx="250" cy="158" r="8" stroke="url(#goldSilk)" stroke-width="1.3"/>
+                  <path d="M180 246 L180 278 M168 242 L158 268 M192 242 L202 268" stroke="url(#goldSilk)" stroke-width="1.5"/>
+                  <circle cx="180" cy="284" r="5" fill="#F4EBD9"/>
+                  <circle cx="156" cy="273" r="4" fill="#F4EBD9"/>
+                  <circle cx="204" cy="273" r="4" fill="#F4EBD9"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 2 -->
+        <article class="hero-slide" data-slide="1">
+          <div class="hero-slide__bg hero-slide__bg--diamond"></div>
+          <div class="container hero-slide__grid">
+            <div class="hero-slide__content">
+              <span class="eyebrow">NOOR CERTIFIED DIAMONDS</span>
+              <h1>Brilliance Certified to Every Facet</h1>
+              <p>IGI &amp; GIA certified natural solitaires and lightweight everyday diamond silhouettes with 100% buyback transparency.</p>
+              <div class="hero-slide__actions">
+                <a href="#catalog" class="btn btn--gold" data-filter-cat="diamond">Shop Diamonds</a>
+                <a href="#customization" class="btn btn--ghost-light">Customize Your Ring</a>
+              </div>
+              <div class="hero-slide__meta">
+                <span>EF-VVS Natural Diamonds</span>
+                <span>&bull;</span>
+                <span>Independent Lab Reports</span>
+              </div>
+            </div>
+            <div class="hero-slide__visual" aria-hidden="true">
+              <div class="hero-art-frame hero-art-frame--light">
+                <div class="hero-art-frame__caption">
+                  <span class="mono">IGI CERTIFIED SOLITAIRE</span>
+                  <span>Celeste 0.75ct Rose Gold Ring</span>
+                </div>
+                <svg class="hero-ornament-svg" viewBox="0 0 360 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="180" cy="215" r="78" stroke="#C9A24B" stroke-width="6"/>
+                  <circle cx="180" cy="215" r="68" stroke="#E7DFD3" stroke-width="1.5"/>
+                  <polygon points="180,94 218,130 180,174 142,130" stroke="#FFFFFF" stroke-width="2" fill="rgba(255,255,255,0.16)"/>
+                  <polyline points="142,130 218,130" stroke="#FFFFFF" stroke-width="1.2" opacity="0.8"/>
+                  <polyline points="160,112 180,174 200,112" stroke="#FFFFFF" stroke-width="1.1" opacity="0.7"/>
+                  <line x1="180" y1="60" x2="180" y2="82" stroke="#F4EBD9" stroke-width="1.2"/>
+                  <line x1="126" y1="100" x2="140" y2="112" stroke="#F4EBD9" stroke-width="1.2"/>
+                  <line x1="234" y1="100" x2="220" y2="112" stroke="#F4EBD9" stroke-width="1.2"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 3 -->
+        <article class="hero-slide" data-slide="2">
+          <div class="hero-slide__bg hero-slide__bg--plan"></div>
+          <div class="container hero-slide__grid">
+            <div class="hero-slide__content">
+              <span class="eyebrow">ROYAL GOLDEN 11 PLAN</span>
+              <h1>Plan Today. Own Gold With Zero Wastage.</h1>
+              <p>Flexible 11-month gold accumulation plan with locked daily gold weight options and zero VA on select collections.</p>
+              <div class="hero-slide__actions">
+                <a href="#purchase-plan" class="btn btn--gold">Calculate Maturity</a>
+                <button type="button" class="btn btn--ghost-light" data-open-modal="planModal">Enroll Online</button>
+              </div>
+              <div class="hero-slide__meta">
+                <span>Starts at ₹2,000 / month</span>
+                <span>&bull;</span>
+                <span>Redeemable Across 12 Showrooms</span>
+              </div>
+            </div>
+            <div class="hero-slide__visual" aria-hidden="true">
+              <div class="hero-art-frame">
+                <div class="hero-art-frame__caption">
+                  <span class="mono">24K 999 CERTICARD</span>
+                  <span>11-Month Zero VA Accumulation</span>
+                </div>
+                <svg class="hero-ornament-svg" viewBox="0 0 360 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="152" cy="196" r="66" stroke="#C9A24B" stroke-width="2.5" fill="rgba(201,162,75,0.12)"/>
+                  <circle cx="152" cy="196" r="54" stroke="#EBD399" stroke-width="1" stroke-dasharray="4 4"/>
+                  <text x="152" y="191" text-anchor="middle" fill="#F4EBD9" font-family="Cormorant Garamond, serif" font-size="24" font-weight="600">999.9</text>
+                  <text x="152" y="212" text-anchor="middle" fill="#C9A24B" font-family="JetBrains Mono, monospace" font-size="11">FINE GOLD</text>
+                  <circle cx="222" cy="242" r="52" stroke="#C9A24B" stroke-width="2" fill="rgba(50,7,18,0.85)"/>
+                  <circle cx="222" cy="242" r="42" stroke="#C9A24B" stroke-width="1"/>
+                  <text x="222" y="246" text-anchor="middle" fill="#F4EBD9" font-family="Cormorant Garamond, serif" font-size="18">ROYAL</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Carousel Controls -->
+      <div class="hero__controls container">
+        <div class="hero__dots" role="tablist" aria-label="Slide controls">
+          <button type="button" class="hero-dot is-active" data-goto="0" aria-label="Slide 1"></button>
+          <button type="button" class="hero-dot" data-goto="1" aria-label="Slide 2"></button>
+          <button type="button" class="hero-dot" data-goto="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="hero__arrows">
+          <button type="button" class="hero-arrow" id="heroPrev" aria-label="Previous slide"><i data-lucide="arrow-left"></i></button>
+          <button type="button" class="hero-arrow" id="heroNext" aria-label="Next slide"><i data-lucide="arrow-right"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. ARCHED CATEGORY STRIP ================= -->
+    <section class="section categories-section" id="categories">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow eyebrow--maroon">CURATED BY FORM</span>
+          <h2>Shop by Category</h2>
+          <p>Crafted for grand milestones and everyday grace</p>
+        </div>
+
+        <div class="arch-grid reveal" id="categoryArchGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= 3. SIGNATURE COLLECTIONS BENTO ================= -->
+    <section class="section collections-section" id="collections">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow eyebrow--maroon">IN-HOUSE ATELIERS</span>
+            <h2>Signature Collections</h2>
+            <p>Exclusive in-house ateliers celebrating tradition and modern artistry</p>
+          </div>
+          <a href="#catalog" class="link-arrow">Explore All Creations <i data-lucide="arrow-up-right"></i></a>
+        </div>
+
+        <div class="bento-grid reveal">
+          <article class="bento-card bento-card--large bento-card--rajwada">
+            <div class="bento-card__meta">
+              <span class="pill">22K Antique Gold</span>
+            </div>
+            <div class="bento-card__body">
+              <h3>Rajwada Temple Heritage</h3>
+              <p>Deep-relief Kemp and Nakshi temple ornaments inspired by Chola and Vijayanagara architecture.</p>
+              <a href="#catalog" class="link-arrow link-arrow--light" data-filter-cat="gold">View Collection <i data-lucide="arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="bento-card bento-card--wide bento-card--noor">
+            <div class="bento-card__meta">
+              <span class="pill">18K Rose &amp; White Gold</span>
+            </div>
+            <div class="bento-card__body">
+              <h3>Noor Diamonds</h3>
+              <p>EF-VVS natural diamond chokers, studs, and cocktail rings for contemporary celebrations.</p>
+              <a href="#catalog" class="link-arrow link-arrow--light" data-filter-cat="diamond">View Collection <i data-lucide="arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="bento-card bento-card--aurelia">
+            <div class="bento-card__meta">
+              <span class="pill pill--dark">Lightweight Gold</span>
+            </div>
+            <div class="bento-card__body">
+              <h3>Aurelia Everyday</h3>
+              <p>Effortless office-to-evening chains, stackable bracelets, and minimalist studs under ₹50,000.</p>
+              <a href="#catalog" class="link-arrow" data-filter-cat="under50k">View Collection <i data-lucide="arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="bento-card bento-card--samarpan">
+            <div class="bento-card__meta">
+              <span class="pill pill--dark">999 &amp; 925 Pure Silver</span>
+            </div>
+            <div class="bento-card__body">
+              <h3>Samarpan Sacred Silver</h3>
+              <p>Hand-chased puja lamps, deity vigrahams, and heirloom wedding silverware.</p>
+              <a href="#catalog" class="link-arrow" data-filter-cat="silver">View Collection <i data-lucide="arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. INTERACTIVE PRODUCT CATALOG ================= -->
+    <section class="section catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow eyebrow--maroon">TRANSPARENT PRICING &bull; LIVE WEIGHT BREAKUP</span>
+            <h2>Curated Classics &amp; New Arrivals</h2>
+          </div>
+          <div class="catalog-sort">
+            <label for="catalogSortSelect">Sort by</label>
+            <select id="catalogSortSelect">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="weight-asc">Weight: Low to High</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="catalog-toolbar reveal">
+          <div class="filter-tabs" id="catalogFilterTabs" role="tablist" aria-label="Filter jewellery">
+            <button type="button" class="filter-tab is-active" data-filter="all">All</button>
+            <button type="button" class="filter-tab" data-filter="gold">Gold</button>
+            <button type="button" class="filter-tab" data-filter="diamond">Diamond</button>
+            <button type="button" class="filter-tab" data-filter="platinum">Platinum</button>
+            <button type="button" class="filter-tab" data-filter="silver">Silver</button>
+            <button type="button" class="filter-tab" data-filter="under50k">Under ₹50K</button>
+          </div>
+          <div class="catalog-count" id="catalogCountLabel">Showing 8 designs</div>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= 5. ROYAL BRIDES & BESPOKE ATELIER ================= -->
+    <section class="section bridal-section" id="bridal">
+      <div class="container bridal-split reveal">
+        <!-- Left Panel: Royal Brides Studio -->
+        <div class="bridal-panel bridal-panel--studio">
+          <span class="eyebrow">ROYAL BRIDES STUDIO</span>
+          <h2>Curated Trousseau Across Every Tradition</h2>
+          <p>From Muhurtham gold sets and Oddiyanams to reception diamond chokers, explore curated looks tailored for Tamil, Telugu, Malayalam, and North Indian weddings.</p>
+
+          <div class="tradition-tabs" id="traditionTabs">
+            <button type="button" class="tradition-pill is-active" data-tradition="tamil">Tamil Muhurtham</button>
+            <button type="button" class="tradition-pill" data-tradition="telugu">Telugu Kasu &amp; Vaddanam</button>
+            <button type="button" class="tradition-pill" data-tradition="malayalam">Kerala Palakka &amp; Manga</button>
+            <button type="button" class="tradition-pill" data-tradition="north">North Indian Polki</button>
+          </div>
+
+          <div class="tradition-preview" id="traditionPreview"></div>
+
+          <div class="bridal-panel__actions">
+            <button type="button" class="btn btn--gold" data-open-modal="videoModal">Book Private Bridal Lounge</button>
+            <a href="#catalog" class="btn btn--ghost-light" data-filter-cat="gold">View Bridal Harams</a>
+          </div>
+        </div>
+
+        <!-- Right Panel: Bespoke Customization Atelier -->
+        <div class="bridal-panel bridal-panel--atelier" id="customization">
+          <span class="eyebrow eyebrow--maroon">BESPOKE ATELIER</span>
+          <h2>Customize Your Dream Jewellery</h2>
+          <p>Share a sketch, heirloom photo, or inspiration reference. Our CAD designers and master goldsmiths craft one-of-a-kind ornaments to your exact budget and weight.</p>
+
+          <form class="atelier-form" id="bespokeForm" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="bespokeName">Full Name</label>
+                <input type="text" id="bespokeName" required placeholder="e.g., Meenakshi Sundaram" />
+              </div>
+              <div class="form-field">
+                <label for="bespokePhone">WhatsApp Number</label>
+                <input type="tel" id="bespokePhone" required placeholder="+91 98XXX XXXXX" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="bespokeMetal">Metal Preference</label>
+                <select id="bespokeMetal" required>
+                  <option value="22K (916) Gold">22K (916) Yellow / Antique Gold</option>
+                  <option value="18K Gold & Certified Diamonds">18K Gold &amp; Certified Diamonds</option>
+                  <option value="Pt 950 Platinum">Pt 950 Certified Platinum</option>
+                  <option value="999 / 925 Pure Silver">999 / 925 Pure Silver</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="bespokeBudget">Approximate Budget</label>
+                <select id="bespokeBudget" required>
+                  <option value="₹50,000 – ₹1,50,000">₹50,000 – ₹1,50,000</option>
+                  <option value="₹1,50,000 – ₹5,00,000">₹1,50,000 – ₹5,00,000</option>
+                  <option value="₹5,00,000 – ₹15,00,000">₹5,00,000 – ₹15,00,000</option>
+                  <option value="₹15,00,000+ (Bridal Trousseau)">₹15,00,000+ (Bridal Trousseau)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="bespokeFile">Upload Reference Image (Optional)</label>
+              <label class="file-dropzone" for="bespokeFile">
+                <i data-lucide="upload"></i>
+                <span id="bespokeFileName">Attach sketch, heirloom photo, or PDF (Max 10MB)</span>
+                <input type="file" id="bespokeFile" accept="image/*,.pdf" hidden />
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Request Design Quote</button>
+            <p class="form-note">Our master designer responds with 3D CAD estimate &amp; weight breakdown within 24 hours.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. GOLDEN 11 PLAN & ROYAL LIVE ================= -->
+    <section class="section conversion-section" id="purchase-plan">
+      <div class="container dual-band reveal">
+        <!-- Golden 11 Calculator -->
+        <div class="conversion-card conversion-card--plan">
+          <div class="conversion-card__head">
+            <span class="eyebrow eyebrow--maroon">SMART GOLD ACCUMULATION</span>
+            <h2>Royal Golden 11 Purchase Plan</h2>
+            <p>Save monthly for 11 months and redeem with up to 0% VA / making charges on gold and diamond jewellery.</p>
+          </div>
+
+          <div class="calculator">
+            <div class="calculator__top">
+              <label for="monthlyPlanRange">Monthly Installment</label>
+              <span class="calculator__amount mono" id="monthlyPlanDisplay">₹10,000</span>
+            </div>
+            <input type="range" id="monthlyPlanRange" min="2000" max="100000" step="1000" value="10000" aria-label="Monthly installment amount" />
+            <div class="calculator__scale mono">
+              <span>₹2,000</span>
+              <span>₹25,000</span>
+              <span>₹50,000</span>
+              <span>₹1,00,000</span>
+            </div>
+
+            <div class="calculator__outputs">
+              <div class="calc-stat">
+                <span>Total Paid (11 Months)</span>
+                <strong class="mono" id="calcTotalPaid">₹1,10,000</strong>
+              </div>
+              <div class="calc-stat">
+                <span>Est. 22K Gold Weight</span>
+                <strong class="mono" id="calcGoldWeight">9.43 g</strong>
+              </div>
+              <div class="calc-stat calc-stat--highlight">
+                <span>Est. VA Savings (Up to 18%)</span>
+                <strong class="mono" id="calcVaSavings">₹19,800</strong>
+              </div>
+            </div>
+
+            <p class="calculator__disclaimer">Weight estimate calculated at today's 22K rate (₹11,660/g). Actual accumulated weight reflects rate on each payment date.</p>
+            <button type="button" class="btn btn--primary btn--full" data-open-modal="planModal">Start Plan Online</button>
+          </div>
+        </div>
+
+        <!-- Royal Live Video Call Shopping -->
+        <div class="conversion-card conversion-card--live">
+          <div class="conversion-card__head">
+            <span class="eyebrow">PERSONAL SHOWROOM CONCIERGE</span>
+            <h2>Royal Live &mdash; Video Call Shopping</h2>
+            <p>Inspect jewellery live from our showroom floor with a dedicated style specialist via WhatsApp Video or Google Meet.</p>
+          </div>
+
+          <ul class="live-feature-list">
+            <li>
+              <i data-lucide="shield-check"></i>
+              <div>
+                <strong>Real-Time Hallmark Verification</strong>
+                <span>Inspect 6-digit HUID laser engraving and digital scale weight live on camera.</span>
+              </div>
+            </li>
+            <li>
+              <i data-lucide="layers"></i>
+              <div>
+                <strong>Compare Designs Side-by-Side</strong>
+                <span>View try-on proportions, stone clarity, and daylight luster before deciding.</span>
+              </div>
+            </li>
+            <li>
+              <i data-lucide="clock"></i>
+              <div>
+                <strong>Daily 10:00 AM &ndash; 8:30 PM IST</strong>
+                <span>Available in Tamil, English, Telugu, Malayalam, and Hindi.</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="live-status-strip">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>4 Showroom Specialists Currently Available</span>
+          </div>
+
+          <button type="button" class="btn btn--gold btn--full" data-open-modal="videoModal">Book Free Video Slot</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. GIFTING & CORPORATE MILESTONES ================= -->
+    <section class="section gifting-section" id="gifting">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow eyebrow--maroon">THOUGHTFUL HEIRLOOMS</span>
+          <h2>Gifting &amp; Corporate Milestones</h2>
+        </div>
+
+        <div class="gifting-grid reveal">
+          <article class="gift-card">
+            <span class="gift-card__num mono">01</span>
+            <h3>Gifts by Occasion &amp; Budget</h3>
+            <p>Timeless tokens curated for life's celebrations, sealed in signature Royal Jewellers velvet keepsake boxes.</p>
+            <div class="gift-chips">
+              <a href="#catalog" data-filter-cat="under50k">Under ₹50,000</a>
+              <a href="#catalog" data-filter-cat="diamond">Anniversary</a>
+              <a href="#catalog" data-filter-cat="gold">Baby Naming</a>
+              <a href="#catalog" data-filter-cat="silver">Wedding Return Gifts</a>
+            </div>
+            <a href="#catalog" class="link-arrow" data-filter-cat="under50k">Shop Gifts <i data-lucide="arrow-right"></i></a>
+          </article>
+
+          <article class="gift-card">
+            <span class="gift-card__num mono">02</span>
+            <h3>999 Gold Coins &amp; Silver Articles</h3>
+            <p>Tamper-proof CertiCard 24K coins (1g&ndash;50g) and pure silver bowls, lamps, and handcrafted deity idols.</p>
+            <ul class="gift-bullets">
+              <li>Assay-certified 999.9 purity with zero-loss buyback</li>
+              <li>Custom auspicious motif coins (Lakshmi, Ganesha, Balaji)</li>
+            </ul>
+            <a href="#catalog" class="link-arrow" data-filter-cat="silver">Explore Bullion &amp; Silver <i data-lucide="arrow-right"></i></a>
+          </article>
+
+          <article class="gift-card">
+            <span class="gift-card__num mono">03</span>
+            <h3>Corporate Sales &amp; Gift Vouchers</h3>
+            <p>Custom-embossed gold/silver coins and flexible e-gift cards for employee recognition and festive corporate gifting.</p>
+            <ul class="gift-bullets">
+              <li>Dedicated GST invoicing &amp; bespoke company logo minting</li>
+              <li>Instant digital gift cards from ₹2,500 to ₹2,00,000</li>
+            </ul>
+            <button type="button" class="link-arrow link-arrow--btn" data-open-modal="corporateModal">Enquire for Bulk Orders <i data-lucide="arrow-right"></i></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 8. TRUST PILLARS ================= -->
+    <section class="trust-strip" aria-label="Royal Jewellers Trust Promises">
+      <div class="container">
+        <div class="trust-grid reveal">
+          <div class="trust-item">
+            <i data-lucide="award"></i>
+            <h4>100% BIS 916 HUID</h4>
+            <p>Every gold ornament carries a 6-digit laser-etched HUID hallmark.</p>
+          </div>
+          <div class="trust-item">
+            <i data-lucide="gem"></i>
+            <h4>IGI &amp; GIA Diamonds</h4>
+            <p>Conflict-free natural diamonds backed by independent lab certificates.</p>
+          </div>
+          <div class="trust-item">
+            <i data-lucide="refresh-cw"></i>
+            <h4>100% Exchange Value</h4>
+            <p>Transparent zero-deduction exchange on Royal Jewellers gold purchases.</p>
+          </div>
+          <div class="trust-item">
+            <i data-lucide="shield"></i>
+            <h4>Insured Pan-India Delivery</h4>
+            <p>Tamper-proof, 100% transit-insured doorstep shipping.</p>
+          </div>
+          <div class="trust-item">
+            <i data-lucide="sparkles"></i>
+            <h4>Lifetime Maintenance</h4>
+            <p>Complimentary ultrasonic cleaning, polishing, and clasp inspection.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 9. HERITAGE & SHOWROOM LOCATOR ================= -->
+    <section class="section showrooms-section" id="showrooms">
+      <div class="container">
+        <div class="legacy-stats reveal">
+          <div class="legacy-stat">
+            <strong class="serif">55+</strong>
+            <span>Years of Trust</span>
+          </div>
+          <div class="legacy-stat">
+            <strong class="serif">12</strong>
+            <span>Flagship Showrooms</span>
+          </div>
+          <div class="legacy-stat">
+            <strong class="serif">25,000+</strong>
+            <span>Exclusive Designs</span>
+          </div>
+          <div class="legacy-stat">
+            <strong class="serif">1M+</strong>
+            <span>Happy Families</span>
+          </div>
+        </div>
+
+        <div class="locator-card reveal">
+          <div class="locator-card__left">
+            <span class="eyebrow eyebrow--maroon">VISIT OUR SHOWROOMS</span>
+            <h2>Experience Royal Craftsmanship in Person</h2>
+            <p>Walk into any of our flagship boutiques for XRF purity karatmeter testing, bespoke bridal consultations, and Golden 11 plan enrollment.</p>
+
+            <div class="city-selector">
+              <label for="citySelect">Select City</label>
+              <div class="city-pills" id="cityPills"></div>
+            </div>
+          </div>
+
+          <div class="locator-card__right" id="featuredShowroomCard"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand brand--light">
+            <span class="brand__wordmark">ROYAL JEWELLERS</span>
+            <span class="brand__subtext">TIMELESS CRAFTSMANSHIP. CERTIFIED PURITY.</span>
+          </div>
+          <p class="footer-desc">Serving generations since 1968 with BIS 916 HUID hallmarked gold, IGI/GIA natural diamonds, and transparent value-addition billing.</p>
+          <div class="footer-contact">
+            <p><i data-lucide="phone"></i> +91 44 2434 9160 (10 AM &ndash; 9 PM IST)</p>
+            <p><i data-lucide="mail"></i> concierge@royaljewellers.in</p>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Jewellery</h4>
+          <ul>
+            <li><a href="#catalog" data-filter-cat="gold">Gold Jewellery</a></li>
+            <li><a href="#catalog" data-filter-cat="diamond">Diamond Jewellery</a></li>
+            <li><a href="#catalog" data-filter-cat="diamond">Solitaires</a></li>
+            <li><a href="#catalog" data-filter-cat="platinum">Platinum</a></li>
+            <li><a href="#catalog" data-filter-cat="silver">Silver Articles</a></li>
+            <li><a href="#catalog" data-filter-type="coins">Gold Coins</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Royal Exclusives</h4>
+          <ul>
+            <li><a href="#bridal">Royal Brides</a></li>
+            <li><a href="#purchase-plan">Golden 11 Purchase Plan</a></li>
+            <li><button type="button" data-open-modal="videoModal">Royal Live Video Call</button></li>
+            <li><a href="#customization">Jewellery Customization</a></li>
+            <li><a href="#gifting">Gift Vouchers</a></li>
+            <li><button type="button" data-open-modal="corporateModal">Corporate Gifting</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Customer Promise</h4>
+          <ul>
+            <li><a href="#showrooms">BIS Hallmark Guide</a></li>
+            <li><a href="#catalog" data-filter-cat="diamond">Diamond Education</a></li>
+            <li><a href="#showrooms">Exchange &amp; Buyback Policy</a></li>
+            <li><a href="#showrooms">Shipping &amp; Transit Insurance</a></li>
+            <li><button type="button" data-open-modal="accountModal">Track Your Order</button></li>
+            <li><a href="#showrooms">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Popular Searches SEO Strip -->
+      <div class="seo-strip">
+        <div class="seo-row">
+          <strong>Popular Categories:</strong>
+          <a href="#catalog" data-filter-type="earrings">Earrings</a> &middot;
+          <a href="#catalog" data-filter-type="rings">Rings</a> &middot;
+          <a href="#catalog" data-filter-type="mangalsutra">Mangalsutras</a> &middot;
+          <a href="#catalog" data-filter-type="necklace">Necklaces</a> &middot;
+          <a href="#catalog" data-filter-type="necklace">Chokers</a> &middot;
+          <a href="#catalog" data-filter-type="chains">Chains</a> &middot;
+          <a href="#catalog" data-filter-type="bangles">Bangles</a> &middot;
+          <a href="#bridal">Oddiyanam</a>
+        </div>
+        <div class="seo-row">
+          <strong>By Occasion:</strong>
+          <a href="#bridal">Bridal Jewellery</a> &middot;
+          <a href="#collections">Traditional Temple Wear</a> &middot;
+          <a href="#catalog" data-filter-cat="under50k">Office Wear</a> &middot;
+          <a href="#catalog" data-filter-cat="gold">Everyday Gold</a> &middot;
+          <a href="#gifting">Anniversary Gifts</a>
+        </div>
+        <div class="seo-row">
+          <strong>By Recipient:</strong>
+          <a href="#catalog" data-filter-type="bangles">Women's Gold Bangles</a> &middot;
+          <a href="#catalog" data-filter-cat="diamond">Women's Diamond Studs</a> &middot;
+          <a href="#catalog" data-filter-type="chains">Men's Gold Chains</a> &middot;
+          <a href="#catalog" data-filter-cat="platinum">Men's Platinum Rings</a> &middot;
+          <a href="#catalog" data-filter-cat="under50k">Kids' Gold Bracelets</a>
+        </div>
+      </div>
+
+      <!-- Legal & Certifications Bar -->
+      <div class="footer-legal">
+        <p>&copy; 2026 Royal Jewellers India Private Limited. All Rights Reserved.</p>
+        <div class="footer-badges">
+          <span>BIS 916 Hallmarked</span>
+          <span>IGI Certified</span>
+          <span>GIA</span>
+          <span>PGI Platinum</span>
+        </div>
+        <div class="footer-badges footer-badges--payments">
+          <span>UPI</span>
+          <span>Visa</span>
+          <span>Mastercard</span>
+          <span>RuPay</span>
+          <span>NetBanking</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MOBILE STICKY BOTTOM BAR ================= -->
+  <nav class="mobile-bottom-bar" aria-label="Mobile Quick Actions">
+    <a href="#top" class="m-bar-item">
+      <i data-lucide="home"></i>
+      <span>Home</span>
+    </a>
+    <a href="#categories" class="m-bar-item">
+      <i data-lucide="layout-grid"></i>
+      <span>Categories</span>
+    </a>
+    <button type="button" class="m-bar-item" id="mobileRateBtn">
+      <i data-lucide="trending-up"></i>
+      <span>Gold Rate</span>
+    </button>
+    <button type="button" class="m-bar-item" data-open-modal="videoModal">
+      <i data-lucide="video"></i>
+      <span>Royal Live</span>
+    </button>
+    <button type="button" class="m-bar-item" id="mobileBagBtn">
+      <i data-lucide="shopping-bag"></i>
+      <span>Bag (<em id="mobileCartBadge">0</em>)</span>
+    </button>
+  </nav>
+
+  <!-- ================= FLOATING WHATSAPP CONCIERGE ================= -->
+  <div class="wa-widget" id="waWidget">
+    <div class="wa-popover" id="waPopover" hidden>
+      <div class="wa-popover__head">
+        <div>
+          <strong>Royal Concierge</strong>
+          <span>Replies in ~2 minutes</span>
+        </div>
+        <button type="button" class="icon-btn icon-btn--light" id="closeWaPopover" aria-label="Close WhatsApp concierge">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div class="wa-popover__body">
+        <p>Select a quick topic to chat directly with our T. Nagar specialist:</p>
+        <button type="button" class="wa-prompt-btn" data-wa-prompt="Hello Royal Jewellers, please share today's 22K gold rate and wastage details.">Today's Gold Rate</button>
+        <button type="button" class="wa-prompt-btn" data-wa-prompt="Hello Royal Jewellers, I would like to book a Bridal Jewellery appointment.">Bridal Appointment</button>
+        <button type="button" class="wa-prompt-btn" data-wa-prompt="Hello Royal Jewellers, please share details about the Royal Golden 11 Purchase Plan.">Golden 11 Plan Details</button>
+      </div>
+    </div>
+    <button type="button" class="wa-fab" id="waFabBtn" aria-label="Chat with Royal Expert on WhatsApp">
+      <i data-lucide="message-circle"></i>
+      <span>Chat with Royal Expert</span>
+    </button>
+  </div>
+
+  <!-- ================= BACKDROP ================= -->
+  <div class="overlay-backdrop" id="overlayBackdrop" hidden></div>
+
+  <!-- ================= SHOPPING BAG DRAWER ================= -->
+  <aside class="drawer drawer--right" id="cartDrawer" aria-hidden="true" aria-label="Shopping Bag">
+    <div class="drawer__header">
+      <div>
+        <span class="drawer__title">Your Shopping Bag</span>
+        <span class="drawer__subtitle" id="cartItemCountLabel">0 items</span>
+      </div>
+      <button type="button" class="icon-btn" data-close-drawer="cartDrawer" aria-label="Close shopping bag">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+
+    <div class="drawer__shipping-banner">
+      <i data-lucide="shield-check"></i>
+      <span>Complimentary 100% Transit-Insured Delivery Across India</span>
+    </div>
+
+    <div class="drawer__body" id="cartItemsContainer"></div>
+
+    <div class="drawer__footer" id="cartDrawerFooter" hidden>
+      <div class="cart-summary">
+        <div class="cart-summary__row">
+          <span>Estimated Subtotal (Excl. GST)</span>
+          <span class="mono" id="cartSubtotalExcl">₹0</span>
+        </div>
+        <div class="cart-summary__row">
+          <span>GST (3%)</span>
+          <span class="mono" id="cartGstAmount">₹0</span>
+        </div>
+        <div class="cart-summary__row cart-summary__row--total">
+          <span>Grand Total</span>
+          <strong class="mono" id="cartGrandTotal">₹0</strong>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn--primary btn--full" id="secureCheckoutBtn">Secure Online Checkout</button>
+      <button type="button" class="btn btn--whatsapp btn--full" id="whatsappCheckoutBtn">
+        <i data-lucide="message-circle"></i> Order via WhatsApp Concierge
+      </button>
+      <p class="drawer__note">Opening WhatsApp preserves your shopping bag here so you never lose your selection.</p>
+    </div>
+  </aside>
+
+  <!-- ================= WISHLIST DRAWER ================= -->
+  <aside class="drawer drawer--right" id="wishlistDrawer" aria-hidden="true" aria-label="Saved Wishlist">
+    <div class="drawer__header">
+      <div>
+        <span class="drawer__title">Saved Jewellery</span>
+        <span class="drawer__subtitle" id="wishlistCountLabel">0 items</span>
+      </div>
+      <button type="button" class="icon-btn" data-close-drawer="wishlistDrawer" aria-label="Close wishlist">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+    <div class="drawer__body" id="wishlistItemsContainer"></div>
+  </aside>
+
+  <!-- ================= PRODUCT QUICK VIEW MODAL ================= -->
+  <div class="modal" id="quickViewModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle" hidden>
+    <div class="modal__dialog modal__dialog--lg">
+      <button type="button" class="modal__close icon-btn" data-close-modal="quickViewModal" aria-label="Close product view">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="qv-grid" id="quickViewContent"></div>
+    </div>
+  </div>
+
+  <!-- ================= 7-DAY GOLD RATE HISTORY MODAL ================= -->
+  <div class="modal" id="rateHistoryModal" role="dialog" aria-modal="true" aria-labelledby="rateModalTitle" hidden>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close icon-btn" data-close-modal="rateHistoryModal" aria-label="Close rate history">
+        <i data-lucide="x"></i>
+      </button>
+      <span class="eyebrow eyebrow--maroon">CHENNAI BULLION DESK</span>
+      <h3 id="rateModalTitle">7-Day Gold &amp; Silver Rate History</h3>
+      <p class="modal__sub">Indicative retail rates per gram (INR). Updated daily at 10:00 AM IST.</p>
+      <div class="rate-table-wrap" id="rateHistoryTableWrap"></div>
+    </div>
+  </div>
+
+  <!-- ================= ROYAL LIVE VIDEO CALL MODAL ================= -->
+  <div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle" hidden>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close icon-btn" data-close-modal="videoModal" aria-label="Close booking modal">
+        <i data-lucide="x"></i>
+      </button>
+      <span class="eyebrow eyebrow--maroon">ROYAL LIVE CONCIERGE</span>
+      <h3 id="videoModalTitle">Book a Live Video Call Shopping Slot</h3>
+      <p class="modal__sub">Shop from home with our showroom jewellery specialist via WhatsApp Video or Google Meet.</p>
+
+      <form class="modal-form" id="videoBookingForm">
+        <div class="form-field">
+          <label for="vbName">Your Name</label>
+          <input type="text" id="vbName" required placeholder="Enter full name" />
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="vbPhone">WhatsApp / Mobile Number</label>
+            <input type="tel" id="vbPhone" required placeholder="+91 98XXX XXXXX" />
+          </div>
+          <div class="form-field">
+            <label for="vbPlatform">Preferred Platform</label>
+            <select id="vbPlatform">
+              <option value="WhatsApp Video">WhatsApp Video</option>
+              <option value="Google Meet">Google Meet</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="vbDate">Preferred Date</label>
+            <input type="date" id="vbDate" required />
+          </div>
+          <div class="form-field">
+            <label for="vbSlot">Time Slot (IST)</label>
+            <select id="vbSlot">
+              <option>10:30 AM – 11:30 AM</option>
+              <option>12:00 PM – 01:00 PM</option>
+              <option>03:00 PM – 04:00 PM</option>
+              <option>05:30 PM – 06:30 PM</option>
+              <option>07:00 PM – 08:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="vbInterest">Category of Interest</label>
+          <select id="vbInterest">
+            <option>Bridal 22K Gold Trousseau</option>
+            <option>Certified Diamond Jewellery</option>
+            <option>Daily Wear Chains &amp; Bangles</option>
+            <option>Silver Articles &amp; Gold Coins</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Confirm Free Video Slot</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ================= GOLDEN 11 PLAN MODAL ================= -->
+  <div class="modal" id="planModal" role="dialog" aria-modal="true" aria-labelledby="planModalTitle" hidden>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close icon-btn" data-close-modal="planModal" aria-label="Close enrollment modal">
+        <i data-lucide="x"></i>
+      </button>
+      <span class="eyebrow eyebrow--maroon">GOLDEN 11 PURCHASE PLAN</span>
+      <h3 id="planModalTitle">Enroll in Royal Golden 11</h3>
+      <p class="modal__sub">Lock monthly gold weight or value with zero wastage benefits upon 11-month maturity.</p>
+      <form class="modal-form" id="planEnrollForm">
+        <div class="form-field">
+          <label for="peName">Full Name (As per PAN / Aadhaar)</label>
+          <input type="text" id="peName" required placeholder="Full name" />
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="pePhone">Mobile Number</label>
+            <input type="tel" id="pePhone" required placeholder="+91 98XXX XXXXX" />
+          </div>
+          <div class="form-field">
+            <label for="peAmount">Monthly Installment (INR)</label>
+            <input type="number" id="peAmount" min="2000" max="100000" step="1000" value="10000" required />
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="peShowroom">Preferred Home Showroom</label>
+          <select id="peShowroom">
+            <option>Chennai — T. Nagar Flagship</option>
+            <option>Coimbatore — Cross Cut Road</option>
+            <option>Madurai — West Masi Street</option>
+            <option>Bengaluru — Jayanagar</option>
+            <option>Hyderabad — Banjara Hills</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Proceed to Digital Enrollment</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ================= CORPORATE / BULK ENQUIRY MODAL ================= -->
+  <div class="modal" id="corporateModal" role="dialog" aria-modal="true" aria-labelledby="corpModalTitle" hidden>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close icon-btn" data-close-modal="corporateModal" aria-label="Close corporate modal">
+        <i data-lucide="x"></i>
+      </button>
+      <span class="eyebrow eyebrow--maroon">CORPORATE &amp; INSTITUTIONAL DESK</span>
+      <h3 id="corpModalTitle">Bulk Coins &amp; Corporate Gift Vouchers</h3>
+      <p class="modal__sub">Custom logo minting on 24K gold &amp; 999 silver coins with GST invoicing.</p>
+      <form class="modal-form" id="corporateForm">
+        <div class="form-field">
+          <label for="cpCompany">Company / Organization Name</label>
+          <input type="text" id="cpCompany" required placeholder="Organization name" />
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="cpEmail">Work Email</label>
+            <input type="email" id="cpEmail" required placeholder="name@company.com" />
+          </div>
+          <div class="form-field">
+            <label for="cpQty">Estimated Quantity</label>
+            <input type="number" id="cpQty" min="10" value="50" required />
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="cpNotes">Requirement Details</label>
+          <textarea id="cpNotes" rows="3" placeholder="e.g., 5g silver coins with company logo or ₹5,000 Diwali e-vouchers"></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Request Corporate Proposal</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ================= ACCOUNT / CHECKOUT MODAL ================= -->
+  <div class="modal" id="accountModal" role="dialog" aria-modal="true" aria-labelledby="accountModalTitle" hidden>
+    <div class="modal__dialog modal__dialog--sm">
+      <button type="button" class="modal__close icon-btn" data-close-modal="accountModal" aria-label="Close account modal">
+        <i data-lucide="x"></i>
+      </button>
+      <span class="eyebrow eyebrow--maroon">ROYAL PRIVILEGE ACCOUNT</span>
+      <h3 id="accountModalTitle">Sign In via Mobile OTP</h3>
+      <p class="modal__sub">Access your Golden 11 passbook, saved jewellery, and insured order tracking.</p>
+      <form class="modal-form" id="accountForm">
+        <div class="form-field">
+          <label for="accPhone">10-Digit Mobile Number</label>
+          <input type="tel" id="accPhone" pattern="[0-9+\-\s]{10,15}" required placeholder="+91 98XXX XXXXX" />
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Send One-Time Password</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ================= TOAST NOTIFICATION ================= -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
